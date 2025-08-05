@@ -1,0 +1,69 @@
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: url('background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  margin-top: 10vh;
+}
+
+.title {
+  font-size: 3em;
+  margin-bottom: 20px;
+  color: #ffffff;
+  text-shadow: 0 0 10px #fff;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.social-links img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid white;
+  transition: transform 0.3s ease;
+}
+
+.social-links img:hover {
+  transform: scale(1.1);
+}
+
+#musicBtn {
+  font-size: 1.5em;
+  padding: 10px;
+  background-color: #222;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#views {
+  margin-top: 20px;
+  font-size: 1.2em;
+}
+
+.snow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background-image: url('https://media.giphy.com/media/l3vR85PnGsBwu1PFK/giphy.gif');
+  background-repeat: repeat;
+  opacity: 0.3;
+  z-index: 0;
+}
